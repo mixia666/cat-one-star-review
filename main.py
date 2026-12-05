@@ -8,10 +8,10 @@ productivity problem -- and the box was better.
 import os
 import sys
 
-# One star, 21 words, feline grievance + punchline. 115 characters.
+# One star, 21 words, feline grievance + punchline. 119 characters.
 REVIEW = (
-    "One star. He types all day, feeds me late, and calls my keyboard "
-    "naps 'a productivity problem.' The box was better."
+    "One star. He types all day, feeds me late, and files my keyboard "
+    "naps under 'productivity problem.' The box was better."
 )
 
 FALLBACK_TARGET = "/output/entry.txt"
